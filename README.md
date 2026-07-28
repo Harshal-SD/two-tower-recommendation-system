@@ -303,7 +303,7 @@ Several design choices were made to improve modularity and inference efficiency:
 - Recommendation Systems
 - Representation Learning with PyTorch
 - Feature Engineering & Data Preprocessing
-- Model Evaluation (RMSE, Precision@K, Recall@K)
+- Model Evaluation (RMSE)
 - FastAPI & REST API Development
 - Vector-Based Retrieval
 - Modular Software Design
