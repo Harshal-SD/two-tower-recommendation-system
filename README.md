@@ -130,7 +130,7 @@ two-tower-recommendation-system/
 ### Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/two-tower-recommendation-system.git
+git clone https://github.com/Harshal-SD/two-tower-recommendation-system.git
 cd two-tower-recommendation-system
 ```
 
