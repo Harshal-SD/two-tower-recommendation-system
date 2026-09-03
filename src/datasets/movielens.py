@@ -27,6 +27,7 @@ def load_movies():
     return movie_df
 
 
+
 def load_users():
 
     user_df = pd.read_csv(
